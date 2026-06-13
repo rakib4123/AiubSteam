@@ -130,11 +130,6 @@ AiubSteam/                      # repository root
         └── dbo.AiubSteam.sql    # Table schema
 ```
 
-## 🖼 Adding the screenshot
-
-1. Take a screenshot of the running app (the Home screen works well).
-2. Save it as **`docs/home.png`** in the project folder.
-3. Commit it — GitHub will then render it in the [Screenshot](#-screenshot) section above.
 
 ## ⚠️ Security Notes
 
